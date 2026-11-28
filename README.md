@@ -1,8 +1,8 @@
 # Early-Machine-Fault-Detection
 Python code for data processing and machine model training for early machine fault detection
 
-Identify and handle missing data:
-<img width="176" height="263" alt="image" src="https://github.com/user-attachments/assets/22883d26-ad7f-465c-bdf5-00226aff0b79" />
+Identify and handle missing data:\
+<img width="176" height="263" alt="image" src="https://github.com/user-attachments/assets/22883d26-ad7f-465c-bdf5-00226aff0b79" />\
 
 Encode categorial variable and apply feature scaling:
 <img width="847" height="137" alt="image" src="https://github.com/user-attachments/assets/9a2ea436-3822-435c-a4a5-41c674bc07a0" />
